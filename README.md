@@ -106,9 +106,9 @@ npm run dev
 
 ## Deployment Guide
 
-### Frontend on Vercel
+### Frontend on Render
 
-Vercel is optimized for hosting static Vite SPA applications.
+Render is optimized for hosting static Vite SPA applications.
 
 1. **Push to GitHub**: Initialize your repository and push the project files to a remote repository.
 2. **Import Project**: Log into Vercel, select **Add New**, and click **Project**. Import your repository.
